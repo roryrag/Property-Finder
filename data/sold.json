@@ -1,11 +1,12 @@
 {
  "meta": {
-  "lastRefresh": "2026-11-23T21:55:52.222Z",
+  "lastRefresh": "2026-11-30T23:11:05.646Z",
   "totalComps": 33,
   "agentCount": 0,
   "candidateCount": 33,
-  "newCandidatesThisRun": 11,
-  "cleanedAt": "2026-11-27T15:32:20.372Z"
+  "newCandidatesThisRun": 0,
+  "relistedRemovedThisRun": 0,
+  "stillLiveRemovedThisRun": 0
  },
  "listings": [
   {

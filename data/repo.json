@@ -1,87 +1,110 @@
 {
  "meta": {
-  "lastRefresh": "2026-11-23T21:55:52.222Z",
-  "totalListings": 178,
-  "activeCount": 155,
-  "staleCount": 23,
-  "withPrice": 150,
-  "newThisRun": 1,
-  "updatedThisRun": 126,
-  "droppedThisRun": 12,
+  "lastRefresh": "2026-11-30T23:11:05.646Z",
+  "totalListings": 262,
+  "activeCount": 260,
+  "staleCount": 2,
+  "withPrice": 240,
+  "newThisRun": 93,
+  "updatedThisRun": 13,
+  "droppedThisRun": 0,
   "duplicatesMergedThisRun": 0,
-  "rejectedRentalThisRun": 25,
-  "rejectedNonTobagoThisRun": 18,
-  "purgedFromRepoThisRun": 0,
-  "extractCallsUsed": 50,
+  "rejectedRentalThisRun": 33,
+  "rejectedNonTobagoThisRun": 22,
+  "rejectedNoUrlThisRun": 2,
+  "purgedFromRepoThisRun": 9,
+  "quietDroppedThisRun": 0,
+  "liveness": {
+   "checked": 24,
+   "alive": 21,
+   "gone": 2,
+   "unknown": 1
+  },
+  "extractCallsUsed": 40,
   "sources": {
-   "www.seajaderealty.com": 29,
-   "charbonnerealty.com": 25,
-   "rain-properties-tobago.com": 22,
-   "realestatetobago.com": 27,
-   "islreal.com": 30,
+   "www.seajaderealty.com": 32,
+   "charbonnerealty.com": 45,
+   "rain-properties-tobago.com": 24,
+   "realestatetobago.com": 52,
+   "islreal.com": 58,
    "terracaribbean.com": 6,
    "royaltytobago.com": 24,
-   "caribbeanrealestatemls.com": 11,
+   "caribbeanrealestatemls.com": 16,
    "villasoftobago.com": 1,
-   "mybunchofkeys.com": 3
+   "mybunchofkeys.com": 4
   },
   "siteReports": {
    "charbonnerealty.com": {
     "method": "crawl",
     "listings": 28,
     "urlsFound": 112,
+    "newUrls": 88,
+    "seenKnown": 9,
     "jsonld": 0,
     "claude": 28
    },
    "rain-properties-tobago.com": {
     "method": "crawl",
-    "listings": 0,
-    "urlsFound": 35,
+    "listings": 16,
+    "urlsFound": 29,
+    "newUrls": 7,
+    "seenKnown": 22,
     "jsonld": 0,
-    "claude": 0
+    "claude": 16
    },
    "mybunchofkeys.com": {
     "method": "crawl",
-    "listings": 15,
-    "urlsFound": 74,
+    "listings": 23,
+    "urlsFound": 78,
+    "newUrls": 78,
+    "seenKnown": 0,
     "jsonld": 0,
-    "claude": 15
+    "claude": 23
    },
    "realestatetobago.com": {
     "method": "crawl",
     "listings": 32,
     "urlsFound": 64,
+    "newUrls": 37,
+    "seenKnown": 27,
     "jsonld": 0,
     "claude": 32
    },
    "www.seajaderealty.com": {
     "method": "crawl",
-    "listings": 32,
+    "listings": 10,
     "urlsFound": 37,
+    "newUrls": 8,
+    "seenKnown": 29,
     "jsonld": 0,
-    "claude": 32
+    "claude": 10
    },
    "islreal.com": {
     "method": "crawl",
     "listings": 32,
     "urlsFound": 92,
+    "newUrls": 62,
+    "seenKnown": 30,
     "jsonld": 0,
     "claude": 32
    },
    "royaltytobago.com": {
     "method": "crawl",
-    "listings": 24,
+    "listings": 1,
     "urlsFound": 24,
+    "newUrls": 1,
+    "seenKnown": 23,
     "jsonld": 0,
-    "claude": 24
+    "claude": 1
    },
-   "caribbeanMLS": {
-    "method": "search",
-    "listings": 0
-   },
-   "villas": {
-    "method": "search",
-    "listings": 0
+   "caribbeanrealestatemls.com": {
+    "method": "crawl",
+    "listings": 14,
+    "urlsFound": 14,
+    "newUrls": 14,
+    "seenKnown": 0,
+    "jsonld": 14,
+    "claude": 0
    },
    "terracaribbean.com": {
     "method": "search",
@@ -110,8 +133,9 @@
    "url": "https://www.seajaderealty.com/properties/rs394",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Over one acre of land in Bacolet Point with views to ocean and Trinidad",
@@ -133,8 +157,9 @@
    "url": "https://www.seajaderealty.com/properties/rs396",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bacolet, Bacolet Crescent RS390",
@@ -156,11 +181,12 @@
    "url": "https://www.seajaderealty.com/properties/rs390",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
-   "title": "Two-storey holiday home with art studios in Black Rock",
+   "title": "Two-Storey Holiday Home with Studios and Sea View",
    "price": null,
    "beds": 1,
    "baths": 2,
@@ -179,8 +205,9 @@
    "url": "https://www.seajaderealty.com/properties/rs395",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Crown Point, Store Bay Local Road RS358",
@@ -202,14 +229,15 @@
    "url": "https://www.seajaderealty.com/properties/rs358",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
-   "title": "Grafton RS305",
+   "title": "Luxury Villa with Pool and Jacuzzi",
    "price": null,
    "beds": 3,
-   "baths": 2,
+   "baths": 4,
    "type": "villa",
    "size": "1800 sq ft",
    "location": "Grafton",
@@ -225,8 +253,9 @@
    "url": "https://www.seajaderealty.com/properties/rs305",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Grafton, Grafton Road RS369",
@@ -248,8 +277,9 @@
    "url": "https://www.seajaderealty.com/properties/rs369",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Grafton, The Villas at Stonehaven RS363",
@@ -271,8 +301,9 @@
    "url": "https://www.seajaderealty.com/properties/rs363",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Grafton, Grafton Road RS385",
@@ -294,8 +325,9 @@
    "url": "https://www.seajaderealty.com/properties/rs385",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land for Sale Bacolet, Blue Haven Development TL443",
@@ -317,8 +349,9 @@
    "url": "https://www.seajaderealty.com/properties/tl443",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Burleigh Heights Home",
@@ -340,8 +373,9 @@
    "url": "https://charbonnerealty.com/property/burleigh-heights-home/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781219489674,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Newly built Signal Hill home",
@@ -363,8 +397,9 @@
    "url": "https://charbonnerealty.com/property/newly-built-signal-hill-home/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781219489674,
-   "lastSeen": 1793649806389,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Income Generating Home in Sherwood Park",
@@ -386,8 +421,9 @@
    "url": "https://charbonnerealty.com/property/sherwood-park-home/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781219489674,
-   "lastSeen": 1794859429850,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Lot 106 Hope Development",
@@ -408,8 +444,9 @@
    "url": "https://charbonnerealty.com/property/lot-106-hope-development/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781219489674,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land on the quiet Sunningdale Lane",
@@ -431,8 +468,9 @@
    "url": "https://charbonnerealty.com/property/land-on-the-quiet-sunningdale-lane/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781219489674,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Villa Alamanda",
@@ -454,8 +492,9 @@
    "url": "https://charbonnerealty.com/property/villa-alamanda/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781219489674,
-   "lastSeen": 1794859429850,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bacolet Park Land",
@@ -476,8 +515,9 @@
    "url": "https://charbonnerealty.com/property/bacolet-park-land/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781219489674,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Lot 5 Arnos Vale",
@@ -497,8 +537,9 @@
    "url": "https://charbonnerealty.com/property/lot-5-arnos-vale/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781219489674,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Gordon Heights Land",
@@ -520,8 +561,9 @@
    "url": "https://charbonnerealty.com/property/gordon-heights-land/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781234938336,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Davis Drive, Bacolet Land",
@@ -542,8 +584,9 @@
    "url": "https://charbonnerealty.com/property/davis-drive-bacolet-land/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781234938336,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Lambeau Duplex",
@@ -565,8 +608,9 @@
    "url": "https://charbonnerealty.com/property/lambeau-duplex/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781234938336,
-   "lastSeen": 1793649806389,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Riseland Trace Home",
@@ -588,8 +632,9 @@
    "url": "https://charbonnerealty.com/property/riseland-trace-home/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781234938336,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Lot 2 3 Pentlands, Arnos Vale",
@@ -611,8 +656,9 @@
    "url": "https://charbonnerealty.com/property/lot-2-3-pentlands-arnos-vale/",
    "site": "charbonnerealty.com",
    "firstSeen": 1782056840538,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Arawak Avenue, Signal Hill",
@@ -634,8 +680,9 @@
    "url": "https://charbonnerealty.com/property/arawak-avenue-signal-hill/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781234938336,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Pinehurst Drive Home",
@@ -657,8 +704,9 @@
    "url": "https://charbonnerealty.com/property/pinehurst-drive-home/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781234938336,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Whim Development Home",
@@ -680,8 +728,9 @@
    "url": "https://charbonnerealty.com/property/whim-development-home/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781234938336,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Wilson Road Commercial Building",
@@ -699,16 +748,17 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-wilson-road-commercial-building",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1781377924594,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bacolet Blue House",
-   "price": null,
-   "beds": 0,
-   "baths": 0,
+   "price": 2900000,
+   "beds": 3,
+   "baths": 3,
    "type": "house",
-   "size": "",
+   "size": "13,707 sq ft",
    "location": "Bacolet",
    "pool": false,
    "description": "Property for sale in Bacolet area.",
@@ -718,16 +768,17 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-bacolet-blue-house",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bacolet White House",
-   "price": null,
-   "beds": 0,
-   "baths": 0,
+   "price": 3950000,
+   "beds": 4,
+   "baths": 3,
    "type": "house",
-   "size": "",
+   "size": "22,278 sq ft",
    "location": "Bacolet",
    "pool": false,
    "description": "Property for sale in Bacolet area.",
@@ -737,16 +788,17 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-bacolet-white-house",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Canaan House",
-   "price": null,
-   "beds": 0,
-   "baths": 0,
+   "price": 5500000,
+   "beds": 9,
+   "baths": 3,
    "type": "house",
-   "size": "",
+   "size": "11,033 sq ft",
    "location": "Canaan",
    "pool": false,
    "description": "House property for sale in Canaan area.",
@@ -756,16 +808,17 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-canaan-house",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Belmar Trace Townhouse",
-   "price": null,
-   "beds": 0,
-   "baths": 0,
+   "price": 1300000,
+   "beds": 2,
+   "baths": 2,
    "type": "house",
-   "size": "",
+   "size": "926.77 sq ft",
    "location": "Buccoo",
    "pool": false,
    "description": "Townhouse property available for sale in Belmar Trace, Buccoo, Tobago.",
@@ -775,9 +828,10 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-belmar-trace-townhouse",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1794859429850,
+   "lastSeen": 1796080265646,
    "status": "active",
-   "subtype": "townhouse"
+   "subtype": "townhouse",
+   "missed": 0
   },
   {
    "title": "Signal Hill Cottage",
@@ -795,8 +849,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-signal-hill-cottage",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bijou De Caraibes",
@@ -814,8 +869,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-bijou-de-caraibes",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Carpathia Villa",
@@ -833,8 +889,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-carapathia-villa",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land for Sale Riseland, Yorke Trace TL521",
@@ -856,8 +913,9 @@
    "url": "https://www.seajaderealty.com/properties/tl521",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land for Sale Orange Hill",
@@ -879,8 +937,9 @@
    "url": "https://www.seajaderealty.com/properties/tl517",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land for Sale Shirvan, off Cocrico Avenue",
@@ -902,8 +961,9 @@
    "url": "https://www.seajaderealty.com/properties/tl528",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Mount Irvine, Pinehurst Drive RS373",
@@ -925,8 +985,9 @@
    "url": "https://www.seajaderealty.com/properties/rs373",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "3 bedroom property in Lambeau near Petit Trou beach",
@@ -948,8 +1009,9 @@
    "url": "https://www.seajaderealty.com/properties/rs397",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land for Sale in Tobago Plantations",
@@ -970,8 +1032,9 @@
    "url": "https://www.seajaderealty.com/properties/tl487",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Beachfront Land with Sea Views in John Dial",
@@ -994,8 +1057,9 @@
    "url": "https://www.seajaderealty.com/properties/tl503",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land for Sale - Mount Irvine, Kimme Drive TL505",
@@ -1018,8 +1082,9 @@
    "url": "https://www.seajaderealty.com/properties/tl505",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land for Sale - Shaw Park TL513",
@@ -1042,8 +1107,9 @@
    "url": "https://www.seajaderealty.com/properties/tl513",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land for Sale - Hope, Hope Estate TL515",
@@ -1065,8 +1131,9 @@
    "url": "https://www.seajaderealty.com/properties/tl515",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land for Sale - Englishman's Bay, Parrot Hall TL519",
@@ -1088,8 +1155,9 @@
    "url": "https://www.seajaderealty.com/properties/tl519",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bacolet, Bluehaven Development TL520",
@@ -1111,8 +1179,9 @@
    "url": "https://www.seajaderealty.com/properties/tl520",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Arnosvale, Pentlands TL522",
@@ -1134,8 +1203,9 @@
    "url": "https://www.seajaderealty.com/properties/tl522",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781384521270,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Carnbee, Mano Cowie Drive TL524",
@@ -1157,8 +1227,9 @@
    "url": "https://www.seajaderealty.com/properties/tl524",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781452818932,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "La Jolie Villa",
@@ -1176,8 +1247,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-la-jolie-villa",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1793649806389,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Atlantic View House",
@@ -1195,8 +1267,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-atlantic-view-house",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1793649806389,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Moondrops",
@@ -1214,8 +1287,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-moondrops",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bacolet Park",
@@ -1237,8 +1311,9 @@
    "url": "https://realestatetobago.com/property/bacolet-park-2/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Tobago Plantations Villa Cluster B unit",
@@ -1260,8 +1335,9 @@
    "url": "https://realestatetobago.com/property/tobago-plantations-villa-cluster-b-unit/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1793032687208,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Tobago Plantations Villa 120",
@@ -1283,8 +1359,9 @@
    "url": "https://realestatetobago.com/property/tobago-plantations-villa-120/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Buccoo Homes 2",
@@ -1306,8 +1383,9 @@
    "url": "https://realestatetobago.com/property/buccoo-homes-2-3/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Orange Hill",
@@ -1329,8 +1407,9 @@
    "url": "https://realestatetobago.com/property/orange-hill/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Sherwood Court",
@@ -1352,8 +1431,9 @@
    "url": "https://realestatetobago.com/property/sherwood-court/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Lambeau, Brown's Lane",
@@ -1375,8 +1455,9 @@
    "url": "https://realestatetobago.com/property/lambeau-browns-lane/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bacolet Park Lot 184",
@@ -1398,8 +1479,9 @@
    "url": "https://realestatetobago.com/property/bacolet-park-lot-184-2/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bacolet Park Lot 185",
@@ -1421,8 +1503,9 @@
    "url": "https://realestatetobago.com/property/bacolet-park-lot-184/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "35A Kaia Development",
@@ -1444,8 +1527,9 @@
    "url": "https://realestatetobago.com/property/35a-kaia-development/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1794859429850,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Goodwood",
@@ -1467,8 +1551,9 @@
    "url": "https://realestatetobago.com/property/goodwood/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Diamond Heights",
@@ -1490,8 +1575,9 @@
    "url": "https://realestatetobago.com/property/diamond-heights-2/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Samaan Grove",
@@ -1513,8 +1599,9 @@
    "url": "https://realestatetobago.com/property/samaan-grove-2/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Samaan Grove 104",
@@ -1536,8 +1623,9 @@
    "url": "https://realestatetobago.com/property/samaan-grove-104/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Signal Hill, Burleigh Heights",
@@ -1559,8 +1647,9 @@
    "url": "https://realestatetobago.com/property/signal-hill-burleigh-heights/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Grafton House",
@@ -1582,8 +1671,9 @@
    "url": "https://realestatetobago.com/property/grafton-house-2/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Crown Point Guesthouse",
@@ -1605,8 +1695,9 @@
    "url": "https://realestatetobago.com/property/crown-point-guesthouse/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Mt. Grace",
@@ -1627,8 +1718,9 @@
    "url": "https://realestatetobago.com/property/mt-grace/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bacolet Gardens",
@@ -1650,8 +1742,9 @@
    "url": "https://realestatetobago.com/property/bacolet-gardens-3/",
    "site": "realestatetobago.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Orange Hill TL523",
@@ -1673,8 +1766,9 @@
    "url": "https://www.seajaderealty.com/properties/tl523",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land for Sale in Tobago Plantations",
@@ -1692,8 +1786,9 @@
    "url": "https://www.seajaderealty.com/properties/tl437",
    "site": "www.seajaderealty.com",
    "firstSeen": 1781385461399,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Hillcrest Drive Home",
@@ -1715,8 +1810,9 @@
    "url": "https://charbonnerealty.com/property/hillcrest-drive-home/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781463147393,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bacolet Point Land",
@@ -1738,8 +1834,9 @@
    "url": "https://charbonnerealty.com/property/bacolet-point-land/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781463147393,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bacolet Crescent Home",
@@ -1761,8 +1858,9 @@
    "url": "https://charbonnerealty.com/property/bacolet-crescent-home/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781463147393,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Lot 15 Old Whim Estate",
@@ -1784,8 +1882,9 @@
    "url": "https://charbonnerealty.com/property/lot-15-old-whim-estate/",
    "site": "charbonnerealty.com",
    "firstSeen": 1781463147393,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Tobago Plantations Ariyana",
@@ -1807,8 +1906,9 @@
    "url": "https://islreal.com/directory/sale/tobago-plantations-ariyana/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Signal Hill New Build",
@@ -1830,8 +1930,9 @@
    "url": "https://islreal.com/directory/sale/signal-hill-new-build/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Ottley Street Property",
@@ -1853,8 +1954,9 @@
    "url": "https://islreal.com/directory/sale/ottley-street-property/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Spacious 3-Storey Income-Generating Property in Lambeau",
@@ -1876,8 +1978,9 @@
    "url": "https://islreal.com/directory/sale/lambeau/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Grange Reef View Penthouse",
@@ -1899,8 +2002,9 @@
    "url": "https://islreal.com/directory/sale/grange-reef-view-penthouse/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Grafton Ridge",
@@ -1922,8 +2026,9 @@
    "url": "https://islreal.com/directory/sale/grafton-ridge/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Grafton Villa La Jolie",
@@ -1945,8 +2050,9 @@
    "url": "https://islreal.com/directory/sale/grafton-villa-la-jolie/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Charlotteville Property",
@@ -1968,8 +2074,9 @@
    "url": "https://islreal.com/directory/sale/charlotteville-property/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Canoe Bay - Cove Estate",
@@ -1991,8 +2098,9 @@
    "url": "https://islreal.com/directory/sale/canoe-bay-cove-estate/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bacolet Point",
@@ -2014,8 +2122,9 @@
    "url": "https://islreal.com/directory/sale/bacolet-point/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bacolet Emoyeni Villa",
@@ -2037,8 +2146,9 @@
    "url": "https://islreal.com/directory/sale/bacolet-emoyeni-villa/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Arnos Vale Villa Soleil",
@@ -2060,8 +2170,9 @@
    "url": "https://islreal.com/directory/sale/arnos-vale-villa-soleil/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Milford Road Commercial Property",
@@ -2083,8 +2194,9 @@
    "url": "https://islreal.com/directory/sale/milford-road-commercial-property/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Signal Hill",
@@ -2108,8 +2220,9 @@
    "url": "https://islreal.com/directory/sale/signal-hill-3/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "New Luxury Condo Units for Sale",
@@ -2132,8 +2245,9 @@
    "url": "https://islreal.com/directory/sale/new-luxury-condo-units-for-sale/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Plantations",
@@ -2155,8 +2269,9 @@
    "url": "https://islreal.com/directory/sale/plantations/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "New Property in Bacolet",
@@ -2178,8 +2293,9 @@
    "url": "https://islreal.com/directory/sale/new-property-in-bacolet/",
    "site": "islreal.com",
    "firstSeen": 1783528207869,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Lambeau Property",
@@ -2201,8 +2317,9 @@
    "url": "https://islreal.com/directory/sale/lambeau-property/",
    "site": "islreal.com",
    "firstSeen": 1784549949107,
-   "lastSeen": 1794859429850,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Silver Palms",
@@ -2224,8 +2341,9 @@
    "url": "https://realestatetobago.com/property/silver-palms/",
    "site": "realestatetobago.com",
    "firstSeen": 1785156970578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Prime Land in Canaan",
@@ -2247,8 +2365,9 @@
    "url": "https://islreal.com/directory/land/prime-land-in-canaan/",
    "site": "islreal.com",
    "firstSeen": 1785156970578,
-   "lastSeen": 1793649806389,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Crown Point",
@@ -2270,8 +2389,9 @@
    "url": "https://islreal.com/directory/land/crown-point/",
    "site": "islreal.com",
    "firstSeen": 1785156970578,
-   "lastSeen": 1793032687208,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "2 Signal View",
@@ -2293,8 +2413,9 @@
    "url": "https://realestatetobago.com/property/2-signal-view/",
    "site": "realestatetobago.com",
    "firstSeen": 1785761751185,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Community Lane, Mt. Pleasant",
@@ -2312,8 +2433,9 @@
    "url": "https://realestatetobago.com/property/community-lane-mt-pleasant/",
    "site": "realestatetobago.com",
    "firstSeen": 1786360237609,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Tobago Plantations, Villa Cluster 38B",
@@ -2336,8 +2458,9 @@
    "url": "https://terracaribbean.com/TT30207/trinidad/residential-sale/apartment/tobago-plantations-villa-cluster-38b",
    "site": "terracaribbean.com",
    "firstSeen": 1786360237609,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Lambeau Green House",
@@ -2355,8 +2478,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-lambeau-green-house",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1787567949088,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Samaan Grove 99",
@@ -2378,8 +2502,9 @@
    "url": "https://realestatetobago.com/property/samaan-grove-99/",
    "site": "realestatetobago.com",
    "firstSeen": 1787567949088,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Prime Investment Opportunity – Buccoo, Tobago",
@@ -2401,8 +2526,9 @@
    "url": "https://islreal.com/directory/sale/prime-investment-opportunity-buccoo-tobago/",
    "site": "islreal.com",
    "firstSeen": 1788197218204,
-   "lastSeen": 1793032687208,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Highmoor Estate: House & Land Parcels",
@@ -2424,8 +2550,9 @@
    "url": "https://islreal.com/directory/sale/highmoor-scarborough/",
    "site": "islreal.com",
    "firstSeen": 1788795371432,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Beautifully Positioned Land in Top Hill, Mason Hall",
@@ -2447,8 +2574,9 @@
    "url": "https://islreal.com/directory/land/top-hill-mason-hall/",
    "site": "islreal.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land for Sale – Riseland Carnbee, Tobago",
@@ -2470,8 +2598,9 @@
    "url": "https://royaltytobago.com/property/land-for-sale-riseland-carnbee-tobago/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land For Sale – Old Milford Road Lambeau Tobago",
@@ -2493,8 +2622,9 @@
    "url": "https://royaltytobago.com/property/land-for-sale-old-milford-road-lambeau-tobago/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land for Sale – Bacolet Point Tobago",
@@ -2516,8 +2646,9 @@
    "url": "https://royaltytobago.com/property/land-for-sale-bacolet-point-tobago/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bel View Condos",
@@ -2539,8 +2670,9 @@
    "url": "https://royaltytobago.com/property/bel-view-condos/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Canoe Bay Bungalows",
@@ -2562,8 +2694,9 @@
    "url": "https://royaltytobago.com/property/canoe-bay-bungalows-2/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "1 Acre Parcel- Bon Accord",
@@ -2585,8 +2718,9 @@
    "url": "https://royaltytobago.com/property/1-acre-parcel-bon-accord/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Prime 1 Acre Land- Arnos Vale",
@@ -2608,8 +2742,9 @@
    "url": "https://royaltytobago.com/property/prime-1-acre-land-arnos-vale/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Tank Road Signal Hill Land",
@@ -2631,8 +2766,9 @@
    "url": "https://royaltytobago.com/property/tank-road-signal-hill-land/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "8 Orange Hill",
@@ -2654,8 +2790,9 @@
    "url": "https://royaltytobago.com/property/8-orange-hill/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "The Original Sunday School",
@@ -2677,8 +2814,9 @@
    "url": "https://royaltytobago.com/property/the-original-sunday-school/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Eden's Door Development",
@@ -2700,8 +2838,9 @@
    "url": "https://royaltytobago.com/property/edens-door-development/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Bagatelle Plots",
@@ -2719,8 +2858,9 @@
    "url": "https://royaltytobago.com/property/bagatelle-plots/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Burleigh Heights Villa",
@@ -2742,8 +2882,9 @@
    "url": "https://royaltytobago.com/property/burleigh-heights-signal-hill-villa-for-sale/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "76 Hope Estate",
@@ -2765,8 +2906,9 @@
    "url": "https://royaltytobago.com/property/land-with-sea-view-for-sale-hope-estate/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Calder Hall House",
@@ -2788,8 +2930,9 @@
    "url": "https://royaltytobago.com/property/3-bedroom-home-in-calderhall-for-sale/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land in Hope Estate for Sale",
@@ -2811,8 +2954,9 @@
    "url": "https://royaltytobago.com/property/land-in-hope-estate-for-sale/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land in Orange Hill",
@@ -2833,8 +2977,9 @@
    "url": "https://royaltytobago.com/property/land-in-orange-hill/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land In Bon Accord",
@@ -2856,8 +3001,9 @@
    "url": "https://royaltytobago.com/property/17757-2/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "One acre Land in Arnos Vale",
@@ -2879,8 +3025,9 @@
    "url": "https://royaltytobago.com/property/one-acre-land-in-arnos-vale/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land in Carnbee with Seaview",
@@ -2901,8 +3048,9 @@
    "url": "https://royaltytobago.com/property/land-in-carnbee-with-seaview/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land in Carnbee",
@@ -2924,8 +3072,9 @@
    "url": "https://royaltytobago.com/property/land-in-carnbee/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Large Parcel in Carnbee",
@@ -2947,8 +3096,9 @@
    "url": "https://royaltytobago.com/property/large-parcel-in-carnbee/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land in Les Coteaux",
@@ -2970,8 +3120,9 @@
    "url": "https://royaltytobago.com/property/ample-apartment/",
    "site": "royaltytobago.com",
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Hope Estate Lot 124, Tobago",
@@ -2991,8 +3142,9 @@
    "site": "terracaribbean.com",
    "price": 1550000,
    "firstSeen": 1790007544578,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Ready to Move In Home in Lowlands",
@@ -3014,8 +3166,9 @@
    "url": "https://charbonnerealty.com/property/turnkey-home-in-lowlands/",
    "site": "charbonnerealty.com",
    "firstSeen": 1790618422596,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Cayo Pirata",
@@ -3037,8 +3190,9 @@
    "url": "https://charbonnerealty.com/property/cayo-pirata/",
    "site": "charbonnerealty.com",
    "firstSeen": 1790618422596,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Black Rock, Black Rock Dreams",
@@ -3060,8 +3214,9 @@
    "url": "https://realestatetobago.com/property/black-rock-black-rock-dreams/",
    "site": "realestatetobago.com",
    "firstSeen": 1790618422596,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Signal Heights",
@@ -3079,8 +3234,9 @@
    "url": "https://realestatetobago.com/property/signal-heights/",
    "site": "realestatetobago.com",
    "firstSeen": 1790618422596,
-   "lastSeen": 1793032687208,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Lambeau",
@@ -3102,8 +3258,9 @@
    "url": "https://islreal.com/directory/sale/lambeau-3/",
    "site": "islreal.com",
    "firstSeen": 1791227250496,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Scarborough, Lower Milford Road",
@@ -3125,8 +3282,9 @@
    "url": "https://islreal.com/directory/sale/scarborough-lower-milford-road/",
    "site": "islreal.com",
    "firstSeen": 1791227250496,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "6 Bedroom Seafront Villa for Sale in Bacolet, Tobago",
@@ -3150,7 +3308,8 @@
    "site": "caribbeanrealestatemls.com",
    "firstSeen": 1791227250496,
    "lastSeen": 1794859429850,
-   "status": "active"
+   "status": "stale",
+   "missed": 1
   },
   {
    "title": "Jacaranda House",
@@ -3172,15 +3331,16 @@
    "url": "https://www.villasoftobago.com/3bedroom_forsale.html",
    "site": "villasoftobago.com",
    "firstSeen": 1791227250496,
-   "lastSeen": 1794859429850,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Hibiscus, Tobago",
    "price": 3950000,
    "price_usd": 26860000,
    "beds": 5,
-   "baths": 4,
+   "baths": 4.5,
    "type": "house",
    "size": "3,400 sq ft",
    "location": "Black Rock, Tobago",
@@ -3196,8 +3356,9 @@
    "url": "https://terracaribbean.com/T28230/trinidad/residential-sale/house/hibiscus-tobago/?exclusive=true",
    "site": "terracaribbean.com",
    "firstSeen": 1791227250496,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Black Rock Dreams Condo",
@@ -3215,16 +3376,17 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-black-rock-dreams-condo",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1791834046095,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Grafton Ridge Estate",
-   "price": null,
-   "beds": 0,
-   "baths": 0,
+   "price": 8400000,
+   "beds": 5,
+   "baths": 6,
    "type": "house",
-   "size": "",
+   "size": "7166 sq ft",
    "location": "Black Rock/Grafton",
    "pool": false,
    "description": "Property listing for Grafton Ridge Estate in Tobago.",
@@ -3234,8 +3396,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-grafton-ridge-estate",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1791834046095,
-   "lastSeen": 1794859429850,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Old Grange Apartment Building",
@@ -3253,8 +3416,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-old-grange-apartment-building",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1791834046095,
-   "lastSeen": 1794859429850,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Spring Gardens House",
@@ -3272,8 +3436,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-spring-garden-house",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1791834046095,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Pascal Village Street, Lot 3",
@@ -3301,14 +3466,14 @@
   },
   {
    "title": "Paraiso Townhouse",
-   "price": null,
-   "beds": 0,
-   "baths": 0,
+   "price": 2500000,
+   "beds": 3,
+   "baths": 2,
    "type": "house",
-   "size": "",
+   "size": "743 sq ft",
    "location": "Bon Accord/Crown Point",
    "pool": false,
-   "description": "",
+   "description": "Fully furnished two-storey townhouse in a convenient location minutes from the airport, beaches, and amenities.",
    "features": [],
    "agent_name": "",
    "agent_phone": "",
@@ -3316,8 +3481,9 @@
    "site": "rain-properties-tobago.com",
    "subtype": "townhouse",
    "firstSeen": 1792428660403,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Samaan Grove Yellow House",
@@ -3335,8 +3501,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-samaan-grove-yellow-house",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1792428660403,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Orchid Lane House",
@@ -3354,8 +3521,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-orchid-lane-house",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1792428660403,
-   "lastSeen": 1794859429850,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Patricia Trace House",
@@ -3373,8 +3541,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-patricia-trace-house",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1792428660403,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Mt. Pleasant Buccoo Road",
@@ -3394,8 +3563,9 @@
    "url": "https://realestatetobago.com/property/mt-pleasant-buccoo-road/",
    "site": "realestatetobago.com",
    "firstSeen": 1792428660403,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Auchenskeoch Buccoo",
@@ -3417,8 +3587,9 @@
    "url": "https://islreal.com/directory/sale/auchenskeoch-buccoo/",
    "site": "islreal.com",
    "firstSeen": 1792428660403,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Luxury Apartment for Sale in Grange – Breathtaking Coastal Views",
@@ -3440,8 +3611,9 @@
    "url": "https://islreal.com/directory/sale/luxury-apartment-for-sale-in-grange-breathtaking-coastal-views/",
    "site": "islreal.com",
    "firstSeen": 1792428660403,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Mary's hill Tobago house- Cash only Negotiable",
@@ -3463,8 +3635,9 @@
    "url": "https://mybunchofkeys.com/property/marys-hill-tobago-house/",
    "site": "mybunchofkeys.com",
    "firstSeen": 1793032687208,
-   "lastSeen": 1793032687208,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Patience Hill Land in Gated community",
@@ -3486,8 +3659,9 @@
    "url": "https://mybunchofkeys.com/property/patience-hill-land-in-gated-community/",
    "site": "mybunchofkeys.com",
    "firstSeen": 1793032687208,
-   "lastSeen": 1793032687208,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Kaia Development",
@@ -3509,8 +3683,9 @@
    "url": "https://realestatetobago.com/property/kaia-development-3/",
    "site": "realestatetobago.com",
    "firstSeen": 1793032687208,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land for Sale Signal Hill TL535",
@@ -3532,8 +3707,9 @@
    "url": "https://www.seajaderealty.com/properties/tl535",
    "site": "www.seajaderealty.com",
    "firstSeen": 1793032687208,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Land for Sale Signal Hill TL536",
@@ -3555,8 +3731,9 @@
    "url": "https://www.seajaderealty.com/properties/tl536",
    "site": "www.seajaderealty.com",
    "firstSeen": 1793032687208,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "House for sale Bon Accord, Anthony Charles Crescent",
@@ -3578,8 +3755,9 @@
    "url": "https://www.seajaderealty.com/properties/rs399",
    "site": "www.seajaderealty.com",
    "firstSeen": 1793032687208,
-   "lastSeen": 1794859429850,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Prime Land in Happy Hill Trace, Scarborough",
@@ -3601,8 +3779,9 @@
    "url": "https://islreal.com/directory/land/scarborough-happy-hill-trace/",
    "site": "islreal.com",
    "firstSeen": 1793032687208,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Humming Bird Heights",
@@ -3624,8 +3803,9 @@
    "url": "https://royaltytobago.com/property/ample-penthouse/",
    "site": "royaltytobago.com",
    "firstSeen": 1793032687208,
-   "lastSeen": 1793032687208,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Buccoo Bay Road",
@@ -3649,8 +3829,9 @@
    "site": "terracaribbean.com",
    "price": 1750000,
    "firstSeen": 1793032687208,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Lauren Taylor Villa",
@@ -3668,8 +3849,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-lauren-taylor",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1793649806389,
-   "lastSeen": 1793649806389,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Lowlands Apartment Building",
@@ -3687,8 +3869,9 @@
    "url": "https://www.rain-properties-tobago.com/property-sales-lowlands-apartment-building",
    "site": "rain-properties-tobago.com",
    "firstSeen": 1793649806389,
-   "lastSeen": 1793649806389,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Spacious 3-Bedroom Home in Courland Estate",
@@ -3710,215 +3893,9 @@
    "url": "https://islreal.com/directory/sale/courland-estate/",
    "site": "islreal.com",
    "firstSeen": 1793649806389,
-   "lastSeen": 1795470952222,
-   "status": "active"
-  },
-  {
-   "title": "600 Acres of Beachfront Land for Sale, King's Bay, Tobago",
-   "price": null,
-   "beds": null,
-   "baths": null,
-   "type": "land",
-   "size": "26,136,000 sqft",
-   "location": "King's Bay, Tobago",
-   "pool": null,
-   "description": "Beachfront land available for sale in King's Bay.",
-   "features": [
-    "Beachfront",
-    "600 Acres",
-    "Oceanfront"
-   ],
-   "agent_name": null,
-   "agent_phone": null,
-   "url": null,
-   "site": "caribbeanrealestatemls.com",
-   "firstSeen": 1793649806389,
-   "lastSeen": 1793649806389,
-   "status": "stale"
-  },
-  {
-   "title": "3 Bedroom Beachfront Home for Sale, Bacolet, Tobago",
-   "price": 737000,
-   "beds": 3,
-   "baths": 3,
-   "type": "home",
-   "size": "13,840 sqft",
-   "location": "Bacolet, Tobago",
-   "pool": null,
-   "description": "Three bedroom beachfront home in Bacolet.",
-   "features": [
-    "Beachfront",
-    "3 Bedrooms",
-    "3 Bathrooms"
-   ],
-   "agent_name": null,
-   "agent_phone": null,
-   "url": null,
-   "site": "caribbeanrealestatemls.com",
-   "firstSeen": 1793649806389,
-   "lastSeen": 1793649806389,
-   "status": "stale"
-  },
-  {
-   "title": "4 Bedroom Waterfront Villa for Sale, Tobago Plantations, Lowlands, Tobago",
-   "price": 1500000,
-   "beds": 4,
-   "baths": 6,
-   "type": "villa",
-   "size": "19,602 sqft",
-   "location": "Tobago Plantations, Lowlands, Tobago",
-   "pool": null,
-   "description": "Four bedroom waterfront villa located in Tobago Plantations.",
-   "features": [
-    "Waterfront",
-    "6 Bathrooms",
-    "4 Bedrooms"
-   ],
-   "agent_name": null,
-   "agent_phone": null,
-   "url": null,
-   "site": "caribbeanrealestatemls.com",
-   "firstSeen": 1793649806389,
-   "lastSeen": 1793649806389,
-   "status": "stale"
-  },
-  {
-   "title": "3 Bedroom Home for Sale, Galera Point, Tobago",
-   "price": 850000,
-   "beds": 3,
-   "baths": 2,
-   "type": "home",
-   "size": "261,360 sqft",
-   "location": "Galera Point, Tobago",
-   "pool": null,
-   "description": "Three bedroom home in Galera Point.",
-   "features": [
-    "3 Bedrooms",
-    "2 Bathrooms",
-    "Large Lot"
-   ],
-   "agent_name": null,
-   "agent_phone": null,
-   "url": null,
-   "site": "caribbeanrealestatemls.com",
-   "firstSeen": 1793649806389,
-   "lastSeen": 1793649806389,
-   "status": "stale"
-  },
-  {
-   "title": "4 Bedroom Luxury Home for Sale, Mount Irvine, Tobago",
-   "price": 2500000,
-   "beds": 4,
-   "baths": 4,
-   "type": "home",
-   "size": "23,385 sqft",
-   "location": "Mount Irvine, Tobago",
-   "pool": null,
-   "description": "Four bedroom luxury home in Mount Irvine.",
-   "features": [
-    "Luxury",
-    "4 Bedrooms",
-    "4 Bathrooms"
-   ],
-   "agent_name": null,
-   "agent_phone": null,
-   "url": null,
-   "site": "caribbeanrealestatemls.com",
-   "firstSeen": 1793649806389,
-   "lastSeen": 1793649806389,
-   "status": "stale"
-  },
-  {
-   "title": "3 Bedroom Townhomes for Sale, Elephant Tree Beach Club & Villas, Tobago",
-   "price": 385000,
-   "beds": 3,
-   "baths": 3,
-   "type": "villa",
-   "size": null,
-   "location": "Elephant Tree Beach Club & Villas, Tobago",
-   "pool": null,
-   "description": "Three bedroom townhomes at Elephant Tree Beach Club & Villas.",
-   "features": [
-    "Beach Club",
-    "3 Bedrooms",
-    "3 Bathrooms"
-   ],
-   "agent_name": null,
-   "agent_phone": null,
-   "url": null,
-   "site": "caribbeanrealestatemls.com",
-   "firstSeen": 1793649806389,
-   "lastSeen": 1793649806389,
-   "status": "stale"
-  },
-  {
-   "title": "100 Acres of Land for Sale, Cotton Bay, Tobago",
-   "price": 6000000,
-   "beds": null,
-   "baths": null,
-   "type": "land",
-   "size": "4,356,000 sqft",
-   "location": "Cotton Bay, Tobago",
-   "pool": null,
-   "description": "One hundred acres of land in Cotton Bay.",
-   "features": [
-    "100 Acres",
-    "Cotton Bay",
-    "Large Parcel"
-   ],
-   "agent_name": null,
-   "agent_phone": null,
-   "url": null,
-   "site": "caribbeanrealestatemls.com",
-   "firstSeen": 1793649806389,
-   "lastSeen": 1793649806389,
-   "status": "stale"
-  },
-  {
-   "title": "2 Bedroom Townhomes for Sale, Elephant Tree Beach Club & Villas, Tobago",
-   "price": 350000,
-   "beds": 2,
-   "baths": 2,
-   "type": "villa",
-   "size": null,
-   "location": "Elephant Tree Beach Club & Villas, Tobago",
-   "pool": null,
-   "description": "Two bedroom townhomes at Elephant Tree Beach Club & Villas.",
-   "features": [
-    "Beach Club",
-    "2 Bedrooms",
-    "2 Bathrooms"
-   ],
-   "agent_name": null,
-   "agent_phone": null,
-   "url": null,
-   "site": "caribbeanrealestatemls.com",
-   "firstSeen": 1793649806389,
-   "lastSeen": 1793649806389,
-   "status": "stale"
-  },
-  {
-   "title": "6 Bedroom Seafront Villa for Sale in Bacolet, Tobago",
-   "price": 1500000,
-   "beds": 6,
-   "baths": 6,
-   "type": "villa",
-   "size": null,
-   "location": "Bacolet, Tobago",
-   "pool": null,
-   "description": "Six bedroom seafront villa in Bacolet.",
-   "features": [
-    "Seafront",
-    "6 Bedrooms",
-    "6 Bathrooms"
-   ],
-   "agent_name": null,
-   "agent_phone": null,
-   "url": null,
-   "site": "caribbeanrealestatemls.com",
-   "firstSeen": 1793649806389,
-   "lastSeen": 1793649806389,
-   "status": "stale"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Mandevilla",
@@ -3940,8 +3917,9 @@
    "url": "https://charbonnerealty.com/property/mandevilla/",
    "site": "charbonnerealty.com",
    "firstSeen": 1794256236073,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Ocean Drive, Gulf View",
@@ -3963,8 +3941,9 @@
    "url": "https://mybunchofkeys.com/property/ocean-drive-gulf-view/",
    "site": "mybunchofkeys.com",
    "firstSeen": 1794256236073,
-   "lastSeen": 1794256236073,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Prime Land Parcels in James Street, Goodwood",
@@ -3986,14 +3965,15 @@
    "url": "https://islreal.com/directory/land/james-street-goodwood/",
    "site": "islreal.com",
    "firstSeen": 1794256236073,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Mirage, Tobago",
    "price": 14800000,
    "beds": 7,
-   "baths": 7,
+   "baths": 7.5,
    "type": "house",
    "size": "15500 sq ft (floor area)",
    "location": "Black Rock, Tobago",
@@ -4009,8 +3989,9 @@
    "url": "https://terracaribbean.com/T27452/trinidad/residential-sale/house/mirage-tobago/",
    "site": "terracaribbean.com",
    "firstSeen": 1794256236073,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "Calabash House",
@@ -4032,8 +4013,9 @@
    "url": "https://charbonnerealty.com/property/calabash-house/",
    "site": "charbonnerealty.com",
    "firstSeen": 1794859429850,
-   "lastSeen": 1794859429850,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   },
   {
    "title": "2 Bedroom Townhomes for Sale, Elephant Tree Beach Club & Villas, Tobago",
@@ -4056,7 +4038,8 @@
    "site": "caribbeanrealestatemls.com",
    "firstSeen": 1794859429850,
    "lastSeen": 1794859429850,
-   "status": "active"
+   "status": "stale",
+   "missed": 1
   },
   {
    "title": "Tomas Villa – A Turnkey Investment Opportunity in Bon Accord, Tobago",
@@ -4078,8 +4061,2181 @@
    "url": "https://charbonnerealty.com/property/tomas-villa-a-turnkey-investment-opportunity-in-bon-accord-tobago/",
    "site": "charbonnerealty.com",
    "firstSeen": 1795470952222,
-   "lastSeen": 1795470952222,
-   "status": "active"
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Villa Frangipani",
+   "price": 3060000,
+   "beds": 4,
+   "baths": 4,
+   "type": "villa",
+   "size": "2,600 sq ft",
+   "location": "Bacolet",
+   "pool": true,
+   "description": "A well-maintained ocean view villa with beach access in Bacolet Point, designed to maximize Caribbean trade winds, featuring four en suite bedrooms and a large swimming pool.",
+   "features": [
+    "Swimming Pool",
+    "Ocean view",
+    "Fully equipped kitchen"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/villa-frangipani/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Bacolet Gardens Apartment Building",
+   "price": 2482000,
+   "beds": 3,
+   "baths": 3,
+   "type": "apartment",
+   "size": "",
+   "location": "Bacolet",
+   "pool": false,
+   "description": "A three-storey apartment building with three one-bedroom units in an established neighbourhood near Scarborough, offering potential for secondary income and expansion opportunities.",
+   "features": [
+    "Fully Fenced",
+    "Parking available",
+    "Mature fruit trees"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/bacolet-gardens-apartment-building/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Canaan Land",
+   "price": 595000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "5008 sq ft",
+   "location": "Canaan",
+   "pool": false,
+   "description": "Approximately 5008 square feet of land in a quiet development in Canaan, minutes from Crown Point amenities including airport, shopping, and beaches.",
+   "features": [
+    "Access to Water & Electricity",
+    "Supermarket/Store nearby",
+    "Freehold"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/canaan-land/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Villa Cluster 30A Tobago Plantations",
+   "price": 1850000,
+   "beds": 2,
+   "baths": 2,
+   "type": "villa",
+   "size": "",
+   "location": "Tobago Plantations",
+   "pool": true,
+   "description": "Ground floor holiday villa cluster with golf course views, two bedrooms with en suite bathrooms, open-plan living area, and pool deck in the popular Tobago Plantations development.",
+   "features": [
+    "Swimming Pool",
+    "Golf Course view",
+    "Air Conditioning throughout"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/villa-cluster-30a-tobago-plantations/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "47 Cocrico Avenue",
+   "price": 1475000,
+   "beds": 3,
+   "baths": 3,
+   "type": "house",
+   "size": "2400 sq ft",
+   "location": "Buccoo",
+   "pool": false,
+   "description": "Three bedroom, three bathroom home in a quiet neighbourhood in Buccoo, sitting on 5300 square feet of land, with additional office space and laundry room, suitable for families or elderly residents.",
+   "features": [
+    "Fully Fenced",
+    "Garage",
+    "Supermarket/Store nearby"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/47-cocrico-avenue/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "John Gorman Trace, Crown Point",
+   "price": null,
+   "beds": 1,
+   "baths": 1,
+   "type": "apartment",
+   "size": "",
+   "location": "Crown Point",
+   "pool": false,
+   "description": "First floor, one bedroom, one bathroom elegantly furnished apartment in a gated compound in Crown Point, within walking distance to banking, dining, shopping and beaches.",
+   "features": [
+    "Air Conditioning throughout",
+    "Fully Fenced",
+    "Gated Community"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/john-gorman-trace-crown-point/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Lot 12 Hope Development, Trinidad",
+   "price": 1100000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "12,896 sq ft",
+   "location": "Hope",
+   "pool": false,
+   "description": "12,986 square feet of sloping land on the 50 acre Hope Estate eco-conscious community with 180 degree uninterrupted views of Hillsborough Bay and the Atlantic Ocean.",
+   "features": [
+    "Ocean view",
+    "WASA connection",
+    "Supermarket/Store nearby"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/lot-12-hope-development/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Stanmore House, Tobago Plantations",
+   "price": 5440000,
+   "beds": 4,
+   "baths": 5,
+   "type": "house",
+   "size": "3,000 sq ft",
+   "location": "Tobago Plantations",
+   "pool": true,
+   "description": "Four bedroom fully air conditioned home in the gated Tobago Plantations development with golf course views and wrap around veranda.",
+   "features": [
+    "Swimming Pool",
+    "Golf Course view",
+    "Gated Community"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/stanmore-house-tobago-plantations/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Kapinjala Villa",
+   "price": 3910000,
+   "beds": 4,
+   "baths": 4,
+   "type": "villa",
+   "size": "2,000 sq ft",
+   "location": "Arnos Vale",
+   "pool": true,
+   "description": "Four-bedroom luxury villa on approximately one acre in Arnos Vale with stunning hillside and sea views, chef ready kitchen, and 40ft infinity-edge swimming pool.",
+   "features": [
+    "Swimming Pool",
+    "Ocean view",
+    "Fully equipped kitchen"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/kapinjala-villa/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Dolphin Villa",
+   "price": 2890000,
+   "beds": 6,
+   "baths": 4.5,
+   "type": "villa",
+   "size": "",
+   "location": "Scarborough",
+   "pool": true,
+   "description": "One-storey six-bedroom villa in a peaceful residential area within walking distance to Minister's Bay with spacious kitchen, living areas, and 40 foot swimming pool.",
+   "features": [
+    "Swimming Pool",
+    "Fully equipped kitchen",
+    "Air Conditioned Bedrooms"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/dolphin-villa/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Prospect Estate",
+   "price": 3950000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "198,198 sq ft",
+   "location": "Orange Hill",
+   "pool": false,
+   "description": "4.55 acres of land in Prospect Estate with Town and Country Approvals for subdivision, gentle slope, panoramic Atlantic Ocean views, and proximity to Scarborough and beaches.",
+   "features": [
+    "Access to Water & Electricity",
+    "Panoramic Ocean Views",
+    "Road Access"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/prospect-estate/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Bon Accord Land",
+   "price": 775000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "6,146.19 sq ft",
+   "location": "Bon Accord",
+   "pool": false,
+   "description": "Flat, freehold land parcel located seconds from ANR Robinson International Airport with access to water, electricity, and nearby amenities including Store Bay and Pigeon Point.",
+   "features": [
+    "Access to Water & Electricity",
+    "Supermarket/Store nearby",
+    "Near Airport"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/bon-accord-land/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Seashell 135",
+   "price": 2450000,
+   "beds": 3,
+   "baths": 3,
+   "type": "house",
+   "size": "6,049 sq ft",
+   "location": "Bon Accord",
+   "pool": true,
+   "description": "Popular holiday home on Bon Accord estate with gingerbread design, wooden fretwork, freeform swimming pool with jacuzzi, and convenient access to Pigeon Point and Store Bay.",
+   "features": [
+    "Swimming Pool",
+    "Fully Equipped Kitchen",
+    "Landscaped Garden"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/seashell-135/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Fixer-Upper Home in Sherwood Park",
+   "price": 925000,
+   "beds": 2,
+   "baths": 2,
+   "type": "house",
+   "size": "9,537 sq ft",
+   "location": "Carnbee",
+   "pool": false,
+   "description": "1980s family home requiring renovations with mature tropical garden, fruit trees, and sea views, ideally located near Scarborough and multiple beaches.",
+   "features": [
+    "Fully Fenced",
+    "Beach nearby",
+    "Supermarket/Store nearby"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/fixer-upper-home-in-sherwood-park/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Sunningdale Lane Home steps away from Grange Bay",
+   "price": 4420000,
+   "beds": 6,
+   "baths": 6,
+   "type": "villa",
+   "size": "22000 sq ft",
+   "location": "Mount Irvine",
+   "pool": true,
+   "description": "Six bedroom villa on Sunningdale Lane bordering Mt. Irvine Golf Course with direct access to Grange Bay beach, featuring swimming pool with spa and landscaped gardens.",
+   "features": [
+    "Swimming Pool",
+    "Golf Course nearby",
+    "Beach nearby"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/sunningdale-lane-home-steps-away-from-grange-bay/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Five bedroom bungalow in Bacolet",
+   "price": 2750000,
+   "beds": 5,
+   "baths": 5,
+   "type": "house",
+   "size": "14570 sq ft",
+   "location": "Bacolet",
+   "pool": true,
+   "description": "Five bedroom one-storey bungalow in Bacolet with views of hills and ocean, designed to maximize breezes with open plan living spaces and pool deck ideal for entertaining.",
+   "features": [
+    "Swimming Pool",
+    "Beach nearby",
+    "Fully Fenced"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/five-bedroom-bungalow-in-bacolet/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Commercial Property on Shirvan Road",
+   "price": 2210000,
+   "beds": 0,
+   "baths": 0,
+   "type": "commercial",
+   "size": "8589 sq ft",
+   "location": "Buccoo",
+   "pool": false,
+   "description": "8,859 square feet of flat land with one-storey building on Shirvan Road previously occupied by restaurants and bars, centrally located and suitable for various commercial uses.",
+   "features": [
+    "Parking available",
+    "Beach nearby",
+    "Access to Water & Electricity"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/commercial-property-on-shirvan-road/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Ocean front property in Bacolet",
+   "price": 2550000,
+   "beds": 1,
+   "baths": 0,
+   "type": "house",
+   "size": "19,502 sq ft",
+   "location": "Bacolet",
+   "pool": false,
+   "description": "Ocean front property with 19,502 sq ft of flat freehold land, newly constructed one bedroom cottage, and approvals for additional three bedroom home with swimming pool.",
+   "features": [
+    "Ocean view",
+    "Beach nearby",
+    "Furnished"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/ocean-front-property-in-bacolet/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Land at Merchantman Avenue, Bon Accord",
+   "price": 1375000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "21,763 sq ft",
+   "location": "Bon Accord",
+   "pool": false,
+   "description": "21,763 sq ft freehold land in prime Bon Accord neighbourhood, less than five minutes from the airport and close to Crown Point amenities.",
+   "features": [
+    "Beach nearby",
+    "Access to Water & Electricity",
+    "Supermarket/Store nearby"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/land-at-merchantman-avenue-bon-accord/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Land in Calder Hall",
+   "price": 525000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "6,407 sq ft",
+   "location": "Calder Hall",
+   "pool": false,
+   "description": "6,407 sq ft variably sloping freehold land in Bagatelle #3 residential area, suitable for development with town and country approvals and access to utilities.",
+   "features": [
+    "Access to Water & Electricity",
+    "Supermarket/Store nearby"
+   ],
+   "agent_name": "Charbonne Realty",
+   "agent_phone": "868-683-7676",
+   "url": "https://charbonnerealty.com/property/land-in-calder-hall/",
+   "site": "charbonnerealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Oleander Villa",
+   "price": 4850000,
+   "beds": 4,
+   "baths": 3,
+   "type": "villa",
+   "size": "11,202 sq ft",
+   "location": "Mt. Irvine",
+   "pool": true,
+   "description": "An elevated hillside villa with sweeping views overlooking Pigeon Point and Buccoo Reef, featuring a 30-foot pool and exquisitely maintained tropical gardens.",
+   "features": [
+    "30-Foot Swimming Pool",
+    "Panoramic coastal views",
+    "Landscaped Gardens with Mature Fruit Trees"
+   ],
+   "agent_name": "",
+   "agent_phone": "(868) 631-0766",
+   "url": "https://www.rain-properties-tobago.com/property-sales-oleander-villa",
+   "site": "rain-properties-tobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Villa Teak",
+   "price": 4000000,
+   "beds": 3,
+   "baths": 3,
+   "type": "villa",
+   "size": "2,800 sq ft",
+   "location": "Mt. Irvine",
+   "pool": true,
+   "description": "Luxurious villa overlooking the championship golf course at Mount Irvine Bay with stunning views of the golf course and Caribbean Sea.",
+   "features": [
+    "Private plunge pool",
+    "Fully equipped kitchen",
+    "Spacious shady veranda"
+   ],
+   "agent_name": "RAIN Property Management & Real Estate Ltd.",
+   "agent_phone": "+1 (868) 631 0766",
+   "url": "https://www.rain-properties-tobago.com/property-sales-villa-teak",
+   "site": "rain-properties-tobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Sunset Ridge, Goodwood Park",
+   "price": 9900000,
+   "beds": 4,
+   "baths": 3,
+   "type": "house",
+   "size": "5200 sq ft",
+   "location": "Goodwood Park",
+   "pool": true,
+   "description": "Perched on a scenic hillside with sweeping sea views, this estate features panoramic views overlooking the yacht club and sea with a private pool and independent living quarters.",
+   "features": [
+    "Private Pool",
+    "Sea Views",
+    "Independent Living Quarters"
+   ],
+   "agent_name": "Tucker Real Estate",
+   "agent_phone": "(868) 628-9307",
+   "url": "https://mybunchofkeys.com/property/sunset-ridge-goodwood-park/",
+   "site": "mybunchofkeys.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Franklyn Estate",
+   "price": 6500000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "574992 sq. ft.",
+   "location": "Arnos Vale",
+   "pool": false,
+   "description": "13.5 acre estate with two-bedroom main house and one-bedroom caretaker cottage featuring commanding Caribbean Sea views with potential for eco-tourism, farming, or residential development.",
+   "features": [
+    "Sea View",
+    "Mountain View"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/franklyn-estate/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Tobago Plantations",
+   "price": 6000000,
+   "beds": 4,
+   "baths": 4,
+   "type": "villa",
+   "size": "3600 sq. ft.",
+   "location": "Lowlands",
+   "pool": true,
+   "description": "Two-storey villa on the golf course in Tobago Plantations resort with airy spacious design, large verandah, 16x36 swimming pool, and landscaped garden suitable for holiday or permanent residence.",
+   "features": [
+    "Swimming Pool",
+    "Air-Conditioned",
+    "Landscaped Garden"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/tobago-plantations/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Bacolet Blue Haven villa site",
+   "price": 5950000,
+   "beds": 3,
+   "baths": 0,
+   "type": "land",
+   "size": "31853 sq ft",
+   "location": "Bacolet",
+   "pool": false,
+   "description": "A 3/4 acre seafront parcel with an existing 3-bedroom villa overlooking the sea and potential for multiple units.",
+   "features": [
+    "Sea front",
+    "Sea View",
+    "Freehold"
+   ],
+   "agent_name": "Caribbean Estates",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/bacolet-blue-haven-villa-site/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Stonehaven Villa",
+   "price": 4488000,
+   "beds": 4,
+   "baths": 4,
+   "type": "villa",
+   "size": "2600 sq ft",
+   "location": "Grafton",
+   "pool": true,
+   "description": "A luxurious French Colonial style 4-bedroom villa with stunning sea views and private infinity edge pool in the Stonehaven compound.",
+   "features": [
+    "Sea View",
+    "Swimming Pool",
+    "Air-Conditioned"
+   ],
+   "agent_name": "Caribbean Estates",
+   "agent_phone": "868 639 5263",
+   "url": "https://realestatetobago.com/property/stonehaven-villa/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "2 Burleigh Heights Branch Trace",
+   "price": 5406000,
+   "beds": 6,
+   "baths": 6,
+   "type": "villa",
+   "size": "5290 sq ft",
+   "location": "Signal Hill",
+   "pool": true,
+   "description": "A well-appointed 6-bedroom Mediterranean-style villa with swimming pool and spa, fenced tennis court, and views of Scarborough and the Atlantic Ocean.",
+   "features": [
+    "Sea View",
+    "Swimming Pool",
+    "Tennis Court"
+   ],
+   "agent_name": "Caribbean Estates",
+   "agent_phone": "868 639 5263",
+   "url": "https://realestatetobago.com/property/2-burleigh-heights-branch-trace/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Villa Soleil",
+   "price": 12919992,
+   "beds": 5,
+   "baths": 5,
+   "type": "villa",
+   "size": "3500 sq ft",
+   "location": "Arnos Vale",
+   "pool": true,
+   "description": "A clifftop villa with Japanese-influenced design featuring dramatic Caribbean Sea views, two swimming pools, private jetty, and self-contained basement apartment.",
+   "features": [
+    "Sea View",
+    "Swimming Pool",
+    "Private Jetty"
+   ],
+   "agent_name": "Caribbean Estates",
+   "agent_phone": "868 639 5263",
+   "url": "https://realestatetobago.com/property/villa-soleil/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "39 Pinehurst Drive",
+   "price": 14960000,
+   "beds": 5,
+   "baths": 7,
+   "type": "villa",
+   "size": "6400 sq ft",
+   "location": "Mt. Irvine",
+   "pool": true,
+   "description": "Elegant villa with 5 ensuite bedrooms, 2 master suites, disappearing edge pool overlooking Mt. Irvine golf course, and handcrafted Nicaraguan woodwork throughout.",
+   "features": [
+    "Central air-conditioning",
+    "Swimming pool",
+    "Mountain and sea views"
+   ],
+   "agent_name": "Caribbean Estates, Lands Villas",
+   "agent_phone": "868 639 5263",
+   "url": "https://realestatetobago.com/property/37-pinehurst-drive-2/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "35 Coral Hill",
+   "price": 10880000,
+   "beds": 4,
+   "baths": 4,
+   "type": "house",
+   "size": "4268 sq ft",
+   "location": "Mt. Irvine",
+   "pool": true,
+   "description": "Historic property built on the site of the old Mt. Irvine Great House, situated on 2.5 acres with panoramic views, shaded by a 200-year-old tamarind tree and featuring a caretaker's cottage.",
+   "features": [
+    "L-shaped swimming pool",
+    "Panoramic views over Mt. Irvine Bay and Buccoo Reef",
+    "Caretaker's cottage"
+   ],
+   "agent_name": "Caribbean Estates, Lands Villas",
+   "agent_phone": "868 639 5263",
+   "url": "https://realestatetobago.com/property/35-coral-hill/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Sapodilla",
+   "price": 17200000,
+   "beds": 5,
+   "baths": 4.5,
+   "type": "villa",
+   "size": "5400 sq ft",
+   "location": "Mt. Irvine",
+   "pool": true,
+   "description": "John Otway designed villa perched on a cliff overlooking Grange Bay and Mt. Irvine Bay with high ceilings, marble floors, wooden verandah, and four ensuite bedrooms with private sitting areas.",
+   "features": [
+    "Cliff-top location with sea views",
+    "Swimming pool and deck",
+    "Deep wooden-floored verandah"
+   ],
+   "agent_name": "Caribbean Estates, Lands Villas",
+   "agent_phone": "868 639 5263",
+   "url": "https://realestatetobago.com/property/sapodilla/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Hope Development Lot 57",
+   "price": 1100000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "10,032 sq ft",
+   "location": "Hope",
+   "pool": false,
+   "description": "Partially cleared land parcel in Phase 3 of Hope Estate development with unblocked sea views across Hope Bay and walking distance to Hope Beach.",
+   "features": [
+    "Sea view",
+    "Walking distance to beach",
+    "Ready for construction"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/hope-development-lot-57/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Bacolet Inez Development C122",
+   "price": 750000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "9970 sq ft",
+   "location": "Bacolet Gardens, Scarborough",
+   "pool": false,
+   "description": "Elevated gently sloping land in the new Inez Development with cool breezes and sea views, all utilities in place.",
+   "features": [
+    "Mountain View",
+    "Sea View",
+    "Freehold"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/bacolet-inez-development-c122/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Carnbee #1",
+   "price": 3000000,
+   "beds": 0,
+   "baths": 0,
+   "type": "commercial",
+   "size": "19,578 sq ft",
+   "location": "Carnbee",
+   "pool": false,
+   "description": "Half acre of flat land on a well-travelled road in a built-up area close to Pennysaver Supermarket and Lowlands Mall with all utilities in place.",
+   "features": [
+    "Road front",
+    "Freehold",
+    "Built-up area"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/carnbee-1/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Bacolet Street, Scarborough",
+   "price": 950000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "21,235 sq ft",
+   "location": "Scarborough",
+   "pool": false,
+   "description": "Plot within walking distance from Court Houses in Scarborough, ideal for professional offices, with 99-year lease coming up for renewal.",
+   "features": [
+    "Road front",
+    "Sea front",
+    "Leasehold"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/bacolet-street-scarborough/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Arnos Vale Road",
+   "price": 650000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "11,076 sq ft",
+   "location": "Moriah",
+   "pool": false,
+   "description": "Three adjoining residential parcels of approximately 11,000 sq ft each, less than 10 minutes from Courland Beach with available utilities.",
+   "features": [
+    "Freehold",
+    "Easily accessible",
+    "Utilities available"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/arnos-vale-road/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Lot 26 Hope Development",
+   "price": 900000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "10,535 sq ft",
+   "location": "Hope, Tobago",
+   "pool": false,
+   "description": "Elevated parcel close to Hope Beach with easy slope to build on and all utilities available on site.",
+   "features": [
+    "Sea View",
+    "Walking distance to the beach",
+    "Close to Scarborough"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/lot-26-hope-development/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Mt. Pelier",
+   "price": 700000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "1.0 Acre",
+   "location": "Scarborough, Tobago",
+   "pool": false,
+   "description": "Large 1-acre parcel on a quiet, leafy road with lovely sea view and water and electricity available.",
+   "features": [
+    "Sea View",
+    "Minutes from Scarborough",
+    "Water and electricity available"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/mt-pelier/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Tobago Plantations Lot 277",
+   "price": 2000000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "17,047 sq ft",
+   "location": "Lowlands, Tobago",
+   "pool": false,
+   "description": "Large flat residential parcel in prestigious Tobago Plantations development with beach access to yellow sandy beach.",
+   "features": [
+    "Beach access",
+    "Golf course development",
+    "Luxury resort amenities"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/tobago-plantations-lot-277/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Hope Development Lot 80",
+   "price": 795000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "10,288 sq. ft.",
+   "location": "Hope, Tobago",
+   "pool": false,
+   "description": "Elevated plot in a rustic residential development with sea-views and high-standard infrastructure near Hope Beach.",
+   "features": [
+    "Sea front",
+    "Walking distance to the beach",
+    "7-minute drive from Scarborough"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/hope-development-lot-80/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Signal Hill",
+   "price": 6500000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "8.94 acres",
+   "location": "Signal Hill, Tobago",
+   "pool": false,
+   "description": "Hillside land ideal for subdivision with outline approval, unrivaled views, and prime location near Scarborough.",
+   "features": [
+    "Unrivaled views",
+    "Ideal for subdivision",
+    "15-minute drive to airport"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/signal-hill/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Courland",
+   "price": 950000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "11,000 sq. ft. each",
+   "location": "Courland, Tobago",
+   "pool": false,
+   "description": "Three adjoining flat, road front residential parcels near Turtle Beach with level terrain ideal for building.",
+   "features": [
+    "Road front",
+    "Walking distance to the beach",
+    "2-minute walk to Turtle Beach"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/courland/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Evergreen Drive",
+   "price": 850000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "10,268 sq. ft.",
+   "location": "Orange Hill, Signal Hill, Scarborough, Tobago",
+   "pool": false,
+   "description": "Sloping parcel of land in a steadily developing area with water and electricity access, suitable for a private home or apartments.",
+   "features": [
+    "Valley View",
+    "10-minute drive from Scarborough",
+    "Quiet cul-de-sac"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/evergreen-drive/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Hope Development Lot 107",
+   "price": 695000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "10,200 sq ft",
+   "location": "Hope, Tobago",
+   "pool": false,
+   "description": "A leasehold plot in Phase 1 of Hope Development located in a cul-de-sac with gentle slope down to a small river and views of lush green hills, 5 minutes from Scarborough with all utilities in place.",
+   "features": [
+    "Valley View",
+    "Near Hope Beach",
+    "All utilities in place"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/hope-development-lot-107-2/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Kaia Lot 7",
+   "price": 1200000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "23,954 sq ft",
+   "location": "Black Rock, Tobago",
+   "pool": false,
+   "description": "A flat, corner residential parcel in the sought-after Kaia Development with high quality homes, all utilities in place, ready for construction, located near Courland Beach and Grafton Beach.",
+   "features": [
+    "Corner parcel",
+    "All utilities in place",
+    "Ready for construction"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/kaia-lot-7/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Bacolet Park, Lot 192",
+   "price": 950000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "9,897.4 sq ft",
+   "location": "Bacolet, Tobago",
+   "pool": false,
+   "description": "An elevated plot with gentle slope offering views of surrounding hills and sparkling sea, nestled in a tranquil environment with lush greenery near Scarborough Port and easy access to beaches.",
+   "features": [
+    "Sea View",
+    "Valley View",
+    "Near Scarborough amenities"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/bacolet-park-lot-192/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Charlotteville, Observatory Road",
+   "price": 600000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "1 acre",
+   "location": "Charlotteville, Tobago",
+   "pool": false,
+   "description": "A 1-acre parcel overlooking Man O War Bay with sweeping views, partially cleared land with a small building and electricity connected, sought-after location for holiday and permanent homes.",
+   "features": [
+    "Sea View",
+    "Valley View",
+    "Electricity connected"
+   ],
+   "agent_name": "real_tobago",
+   "agent_phone": "",
+   "url": "https://realestatetobago.com/property/charlotteville-observatory-road/",
+   "site": "realestatetobago.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Land for Sale Hope, Hope Estate - Lot 26",
+   "price": 900000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "10,535 sq ft",
+   "location": "Hope, Hope Estate",
+   "pool": false,
+   "description": "Spacious corner parcel in Phase 1 of Hope Estate offering a peaceful rural atmosphere ideal for a family home or quiet retreat.",
+   "features": [
+    "Corner lot",
+    "Sloping topography",
+    "10 minutes from Scarborough"
+   ],
+   "agent_name": "Alison de Freitas",
+   "agent_phone": "+1 (868) 689-6438",
+   "url": "https://www.seajaderealty.com/properties/tl530",
+   "site": "www.seajaderealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Land for Sale Crown Point, Crusoe Drive",
+   "price": 2000000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "12,242 sq ft",
+   "location": "Crown Point, Crusoe Drive",
+   "pool": false,
+   "description": "Flat builder's canvas conveniently located south of the runway in the developing tourism hub area of Crown Point.",
+   "features": [
+    "Flat land",
+    "All utilities nearby",
+    "Convenient to airport and amenities"
+   ],
+   "agent_name": "Alison de Freitas",
+   "agent_phone": "+1 (868) 689-6438",
+   "url": "https://www.seajaderealty.com/properties/tl533",
+   "site": "www.seajaderealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Land for Sale Mt St George",
+   "price": 1350000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "4.6 acres",
+   "location": "Mt St George",
+   "pool": false,
+   "description": "Elevated rural hillside parcel offering space, privacy and peaceful countryside setting with approval for sub-division into two parcels.",
+   "features": [
+    "Sub-division approval for two parcels",
+    "Two access points",
+    "15 minutes from Scarborough"
+   ],
+   "agent_name": "Alison de Freitas",
+   "agent_phone": "+1 (868) 689-6438",
+   "url": "https://www.seajaderealty.com/properties/tl537",
+   "site": "www.seajaderealty.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Signal Hill - Quick Sale",
+   "price": 3000000,
+   "beds": 5,
+   "baths": 4,
+   "type": "house",
+   "size": "",
+   "location": "Signal Hill, Scarborough, Tobago",
+   "pool": false,
+   "description": "Five bedroom house with two one-bedroom apartments for extra income, situated in manicured gardens near hospital and Scarborough.",
+   "features": [
+    "Two rental apartments",
+    "Manicured gardens",
+    "Close to hospital and Scarborough"
+   ],
+   "agent_name": "Pat or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/sale/signal-hill-quick-sale/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Main Street, Scarborough",
+   "price": 3200000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "909 sq ft",
+   "location": "Scarborough",
+   "pool": false,
+   "description": "Prime real estate opportunity with two exceptional lots offering stunning sea views on Main Street, ideal for residential or commercial development.",
+   "features": [
+    "Flat, versatile terrain",
+    "Sea views",
+    "Container storage on-site"
+   ],
+   "agent_name": "Pat or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/main-street-scarborough/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Englishman's Bay",
+   "price": 17000000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "1067220 sq ft",
+   "location": "Englishman's Bay",
+   "pool": false,
+   "description": "Rare 24.5-acre promontory with direct beach access and approved plans for a luxurious 40-room boutique hotel on one of the world's most beautiful beaches.",
+   "features": [
+    "Approved hotel development plans",
+    "Direct beach access",
+    "12 villas and restaurant included"
+   ],
+   "agent_name": "Pat or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/englishmans-bay/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Lambeau Land for Sale",
+   "price": 1500000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "15790 sq ft",
+   "location": "Lambeau, Scarborough",
+   "pool": false,
+   "description": "Perfectly located parcel with breathtaking sea views and flat to gently sloping terrain, 15 minutes from the airport and close to the Scarborough sea bridge.",
+   "features": [
+    "Sea views",
+    "Flat to gently sloping terrain",
+    "Close to airport and sea bridge"
+   ],
+   "agent_name": "Pat or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/lambeau-land-for-sale/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Auchenskeoch F3",
+   "price": 4500000,
+   "beds": 0,
+   "baths": 0,
+   "type": "commercial",
+   "size": "43560 sq ft",
+   "location": "Auchenskeoch",
+   "pool": false,
+   "description": "Prime commercial development property with full planning approval, bordering Auchenskeoch Buccoo Bay Road.",
+   "features": [
+    "Full planning approval",
+    "Prime commercial development potential",
+    "Road-facing location"
+   ],
+   "agent_name": "Patricia or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/auchenskeoch-f3/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Bacolet Land",
+   "price": 1100000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "11104 sq ft",
+   "location": "Bacolet",
+   "pool": false,
+   "description": "Prime land with slight slope and stunning sea view, ideal for building a dream home or investment in a coastal location.",
+   "features": [
+    "Sea view",
+    "Slight slope",
+    "Serene environment"
+   ],
+   "agent_name": "Patricia or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/bacolet-land/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Bacolet, Blue Haven Development",
+   "price": 3500000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "57053 sq ft",
+   "location": "Bacolet",
+   "pool": false,
+   "description": "Prime beachfront land in Blue Haven Development, flat terrain, 10 minutes from Scarborough and 5 minutes from Blue Haven Restaurant.",
+   "features": [
+    "Beachfront location",
+    "Flat land",
+    "Near Scarborough"
+   ],
+   "agent_name": "Patricia or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/bacolet-blue-haven-development/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Belmar Trace - Oleander Drive",
+   "price": 2250000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "50000 sq ft",
+   "location": "Belmar Trace",
+   "pool": false,
+   "description": "Lovely land on Oleander Drive off Shirvan Road, close to supermarkets, 10 minutes from beach and airport, 20 minutes to Scarborough.",
+   "features": [
+    "Close to supermarkets",
+    "Near beach and airport",
+    "Prime location"
+   ],
+   "agent_name": "Patricia or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/belmar-trace-oleander-drive/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Carnbee - Kisskadee CT",
+   "price": 1800000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "15655 sq ft",
+   "location": "Carnbee",
+   "pool": false,
+   "description": "Lot 7 in a small gated community with approvals for 8 apartments, underground utilities in place, within walking distance to mall and supermarkets.",
+   "features": [
+    "Gated community",
+    "Approvals for 8 apartments",
+    "Underground utilities"
+   ],
+   "agent_name": "Patricia or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/carnbee-kisskadee-ct/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Charlotteville - Land at Observatory Road",
+   "price": 750000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "36794 sq ft",
+   "location": "Charlotteville",
+   "pool": false,
+   "description": "Triangle shaped land with maximum room for residential building in Flag Staff close to Charlottesville Estate.",
+   "features": [
+    "TTEC and WASA already installed",
+    "36794 sq ft",
+    "3419.5 m2"
+   ],
+   "agent_name": "Patricia or Maz",
+   "agent_phone": "+1868 496 3544",
+   "url": "https://islreal.com/directory/land/charlotteville/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Courland - 5 Lots",
+   "price": 1025715,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "10797 sq ft",
+   "location": "Courland",
+   "pool": false,
+   "description": "Five residential lots on the left side of the road near the junction of Plymouth Road and Grafton Road with a ravine behind and Courland River at the back.",
+   "features": [
+    "Already sub-divided",
+    "Gated property",
+    "Approved for residential dwellings"
+   ],
+   "agent_name": "Patricia or Maz",
+   "agent_phone": "+1868 496 3544",
+   "url": "https://islreal.com/directory/land/courland-5-lots-3/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Courland - 5 Lots",
+   "price": 1034455,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "10889 sq ft",
+   "location": "Courland",
+   "pool": false,
+   "description": "Five residential lots on the left side of the road near the junction of Plymouth Road and Grafton Road with a ravine behind and Courland River at the back.",
+   "features": [
+    "Already sub-divided",
+    "Gated property",
+    "Approved for residential dwellings"
+   ],
+   "agent_name": "Patricia or Maz",
+   "agent_phone": "+1868 496 3544",
+   "url": "https://islreal.com/directory/land/courland-5-lots-2/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Courland - 5 Lots",
+   "price": 1034455,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "10889 sq ft",
+   "location": "Courland",
+   "pool": false,
+   "description": "Five residential lots on the left side of the road near the junction of Plymouth Road and Grafton Road with a ravine behind and Courland River at the back.",
+   "features": [
+    "Already sub-divided",
+    "Gated property",
+    "Approved for residential dwellings"
+   ],
+   "agent_name": "Patricia or Maz",
+   "agent_phone": "+1868 496 3544",
+   "url": "https://islreal.com/directory/land/courland-5-lots/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Courland - 5 Lots B4",
+   "price": 1034455,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "11029 sq ft",
+   "location": "Courland, Tobago",
+   "pool": false,
+   "description": "Flat, fertile land approved for residential dwellings near Plymouth Road and Grafton Road junction with gated access.",
+   "features": [
+    "Already sub-divided",
+    "Courland River access",
+    "Road reserve access"
+   ],
+   "agent_name": "Pat or Maz",
+   "agent_phone": "+1868 496 3544",
+   "url": "https://islreal.com/directory/land/courland-5-lots-b4/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Courland - 5 Lots B5",
+   "price": 1050795,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "11061 sq ft",
+   "location": "Courland, Tobago",
+   "pool": false,
+   "description": "Flat, fertile land approved for residential dwellings near Plymouth Road and Grafton Road junction with gated access.",
+   "features": [
+    "Already sub-divided",
+    "Courland River access",
+    "Road reserve access"
+   ],
+   "agent_name": "Pat or Maz",
+   "agent_phone": "+1868 496 3544",
+   "url": "https://islreal.com/directory/land/courland-5-lots-b5/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Courland Bay- Pristine Opportunity",
+   "price": 12000000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "380611872 sq ft",
+   "location": "Courland Bay, Tobago",
+   "pool": false,
+   "description": "Prime Caribbean beachfront land approved for 21 two-bedroom condos or 18 luxury residential resort units.",
+   "features": [
+    "Approved planning permission",
+    "Caribbean Beach access",
+    "Preliminary plans included"
+   ],
+   "agent_name": "Pat or Maz",
+   "agent_phone": "+1868 496 3544",
+   "url": "https://islreal.com/directory/land/courland-bay-pristine-opportunity/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Lambeau",
+   "price": 15000000,
+   "beds": 72,
+   "baths": 0,
+   "type": "land",
+   "size": "159198 sq ft",
+   "location": "Lambeau, Tobago",
+   "pool": false,
+   "description": "Flat land with approval for a 72 bedroom hotel and two stand-alone villas on Claude Noel highway.",
+   "features": [
+    "Hotel approval",
+    "Two villa units approved",
+    "Claude Noel highway location"
+   ],
+   "agent_name": "Maz",
+   "agent_phone": "+1868 496 3544",
+   "url": "https://islreal.com/directory/land/lambeau-2/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Lambeau C11",
+   "price": 2000000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "13302 sq ft",
+   "location": "Lambeau, Tobago",
+   "pool": false,
+   "description": "Exclusive seafront lots offering breathtaking coastal views and serene ambiance in an unparalleled beachfront setting.",
+   "features": [
+    "Seafront",
+    "Coastal views",
+    "Serene ambiance"
+   ],
+   "agent_name": "Pat Or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/lambeau-c11/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Lambeau Commercial Land",
+   "price": 5000000,
+   "beds": 0,
+   "baths": 0,
+   "type": "commercial",
+   "size": "145490 sq ft",
+   "location": "Lambeau, Tobago",
+   "pool": false,
+   "description": "Newly available commercial land with flat terrain and scenic Atlantic Ocean views spanning 3.34 acres in a prime location.",
+   "features": [
+    "Flat terrain",
+    "Ocean views",
+    "3.34 acres"
+   ],
+   "agent_name": "Pat Or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/lambeau-commercial-land/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Lambeau Village Lot 4",
+   "price": 1000000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "11965 sq ft",
+   "location": "Lambeau Village, Tobago",
+   "pool": false,
+   "description": "Prime parcel of slightly sloped land in the heart of Lambeau Village with potential sea views, just a 1-minute walk to the beach.",
+   "features": [
+    "Beach access",
+    "Sea views",
+    "Garden"
+   ],
+   "agent_name": "Pat Or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/lambeau-village-lot-4/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Lowlands - TPL2",
+   "price": 2400000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "25000 sq ft",
+   "location": "Lowlands",
+   "pool": false,
+   "description": "Flat, residential, leasehold land with western view of 13th hole overlooking the Golf Course.",
+   "features": [
+    "Golf course views",
+    "Flat terrain",
+    "Residential area"
+   ],
+   "agent_name": "Pat Or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/lowlands-tpl2/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Lowlands",
+   "price": 2800000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "10630 sq ft",
+   "location": "Lowlands",
+   "pool": false,
+   "description": "Prime piece of residential land bordering the Claude Noel Highway.",
+   "features": [
+    "Residential area",
+    "Highway access"
+   ],
+   "agent_name": "Pat Or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/lowlands-2/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Montgomery",
+   "price": 1600000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "19308 sq ft",
+   "location": "Montgomery",
+   "pool": false,
+   "description": "Sloping land bordering a ravine and Old Grange Road with spectacular views of Buccoo Reef and Golf course.",
+   "features": [
+    "Buccoo Reef views",
+    "Golf course views",
+    "Ravine border"
+   ],
+   "agent_name": "Pat Or Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/montgomery/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Mt. Irvine - Jacamar Drive Lot 13",
+   "price": 1800000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "31606 sq ft",
+   "location": "Mt. Irvine",
+   "pool": false,
+   "description": "Land in a great location close to the beaches of Buccoo, Grafton and Mt. Irvine.",
+   "features": [
+    "Beach proximity",
+    "Jacamar Drive location"
+   ],
+   "agent_name": "Maz",
+   "agent_phone": "+1868 496 3544 & +1868 680 8628",
+   "url": "https://islreal.com/directory/land/mt-irvine-jacamar-drive-lot-13/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Mt. Irvine - Kimmes Drive Lots 1-15",
+   "price": 837000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "9306 sq ft",
+   "location": "Mt. Irvine",
+   "pool": false,
+   "description": "Multiple residential and townhouse-approved lots with full infrastructure, utilities, and some sea views in upper Mt. Irvine.",
+   "features": [
+    "Planning approval",
+    "Water and electricity supply",
+    "Sea views available"
+   ],
+   "agent_name": "Pat Or Maz",
+   "agent_phone": "+1868 496 3544",
+   "url": "https://islreal.com/directory/land/mt-irvine-kimmes-drive-lots-1-15/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Mt. Marie, Scarborough LOT 1A",
+   "price": 1900000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "25450 sq ft",
+   "location": "Mt. Marie, Scarborough",
+   "pool": false,
+   "description": "Freehold flat land zoned for both commercial and residential use, located across from Bishops High School.",
+   "features": [
+    "Commercial and residential zoning",
+    "Half acre",
+    "Claude Noel Highway frontage"
+   ],
+   "agent_name": "Pat Or Maz",
+   "agent_phone": "+1868 496 3544",
+   "url": "https://islreal.com/directory/land/mt-marie-scarborough-lot-1a/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Grange on the Summit S1",
+   "price": 1200000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "12185 sq ft",
+   "location": "Tobago",
+   "pool": false,
+   "description": "One of eleven approved parcels in a subdivision featuring breathtaking sea views of Buccoo Reef.",
+   "features": [
+    "Sea views of Buccoo Reef",
+    "Subdivision approved",
+    "Townhouse option available"
+   ],
+   "agent_name": "Pat Or Maz",
+   "agent_phone": "+1868 496 3544",
+   "url": "https://islreal.com/directory/land/new-grange-development-s1/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Grange on the Summit S7",
+   "price": 4862939,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "48629 sq ft",
+   "location": "Tobago",
+   "pool": false,
+   "description": "Large lot in New Grange Development subdivision approved for 11 parcels and one townhouse.",
+   "features": [
+    "Subdivision approved",
+    "Large lot size",
+    "Townhouse option available"
+   ],
+   "agent_name": "Pat Or Maz",
+   "agent_phone": "+1868 496 3544",
+   "url": "https://islreal.com/directory/land/new-grange-development-s7/",
+   "site": "islreal.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "5 Bedroom Luxury Villa for Sale, Buccoo, Tobago",
+   "price": 17204000,
+   "beds": 0,
+   "baths": 0,
+   "type": "house",
+   "size": "",
+   "location": "",
+   "pool": false,
+   "description": "5 bedroom luxury villa for sale in Tobago set on a cliffside in Buccoo boasting stunning views of the Caribbean Sea.\n\nCliffside Setting with",
+   "features": [],
+   "agent_name": "",
+   "agent_phone": "",
+   "url": "https://caribbeanrealestatemls.com/properties/5-bedroom-luxury-villa-for-sale-buccoo-tobago-2098f2ec",
+   "site": "caribbeanrealestatemls.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "House for Sale in Riseland, Patience Hill, Tobago",
+   "price": 37403400,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "",
+   "location": "",
+   "pool": false,
+   "description": "House and land for sale with a swimming pool, the house has six bedrooms and four bathrooms and is located in Patience Hill, Riseland. Tobag",
+   "features": [],
+   "agent_name": "",
+   "agent_phone": "",
+   "url": "https://caribbeanrealestatemls.com/properties/house-for-sale-in-riseland-patience-hill-tobago-bd816878",
+   "site": "caribbeanrealestatemls.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Land for sale in Castara Tobago, Tobago",
+   "price": 1088000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "",
+   "location": "",
+   "pool": false,
+   "description": "Over 2000m² of Freehold land in Castara Tobago.\n\nLarge plot of land located at the beautiful Castara Tobago overlooking the ocean. Price rec",
+   "features": [],
+   "agent_name": "",
+   "agent_phone": "",
+   "url": "https://caribbeanrealestatemls.com/properties/land-for-sale-in-castara-tobago-tobago-52f1ec7e",
+   "site": "caribbeanrealestatemls.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "House for sale in Tobago",
+   "price": 2380000,
+   "beds": 0,
+   "baths": 0,
+   "type": "house",
+   "size": "",
+   "location": "",
+   "pool": false,
+   "description": "KDK Villa is located in a quiet residential neighborhood in Mt Pleasant, Tobago. The property is surrounded by residential homes, yet still ",
+   "features": [],
+   "agent_name": "",
+   "agent_phone": "",
+   "url": "https://caribbeanrealestatemls.com/properties/house-for-sale-in-tobago-fbf6f508",
+   "site": "caribbeanrealestatemls.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "4 Bedroom Luxury Home for Sale, Mount Irvine, Tobago",
+   "price": 17000000,
+   "beds": 0,
+   "baths": 0,
+   "type": "house",
+   "size": "",
+   "location": "",
+   "pool": false,
+   "description": "Designed by renowned Barbados architect Ian Morrison, this spectacular house for sale in Tobago features 4,300 sq ft of living space set on ",
+   "features": [],
+   "agent_name": "",
+   "agent_phone": "",
+   "url": "https://caribbeanrealestatemls.com/properties/4-bedroom-luxury-home-for-sale-mount-irvine-tobago-64ac0548",
+   "site": "caribbeanrealestatemls.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "100 Acres of Land for Sale, Cotton Bay, Tobago",
+   "price": 40800000,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "",
+   "location": "",
+   "pool": false,
+   "description": "100 acres of land for sale in Tobago located in Cotton Bay near King Peter’s Bay on the western coast of the island. This large parcel of la",
+   "features": [],
+   "agent_name": "",
+   "agent_phone": "",
+   "url": "https://caribbeanrealestatemls.com/properties/100-acres-of-land-for-sale-cotton-bay-tobago-8de78600",
+   "site": "caribbeanrealestatemls.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "New 1 Bedroom Apartments for Sale, Plymouth Peninsula, Tobago",
+   "price": 1965200,
+   "beds": 0,
+   "baths": 0,
+   "type": "house",
+   "size": "",
+   "location": "",
+   "pool": false,
+   "description": "Stylish 1 bedroom new construction apartments for sale at Plymouth Peninsula in Plymouth, Tobago with resort-style amenities and stunning se",
+   "features": [],
+   "agent_name": "",
+   "agent_phone": "",
+   "url": "https://caribbeanrealestatemls.com/properties/new-1-bedroom-apartments-for-sale-plymouth-peninsula-tobago-9e09efc9",
+   "site": "caribbeanrealestatemls.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "New 2 Bedroom Apartments for Sale, Plymouth Peninsula, Tobago",
+   "price": 3189200,
+   "beds": 0,
+   "baths": 0,
+   "type": "house",
+   "size": "",
+   "location": "",
+   "pool": false,
+   "description": "Stylish 2 bedroom new construction apartments for sale at Plymouth Peninsula in Plymouth, Tobago with resort-style amenities and stunning se",
+   "features": [],
+   "agent_name": "",
+   "agent_phone": "",
+   "url": "https://caribbeanrealestatemls.com/properties/new-2-bedroom-apartments-for-sale-plymouth-peninsula-tobago-4f241f2c",
+   "site": "caribbeanrealestatemls.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Plot of Land in Hope Estate, Tobago",
+   "price": 960860,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "",
+   "location": "",
+   "pool": false,
+   "description": "A 10,021 sq ft plot of land located in Hope Estate, Tobago. This property offers ocean views and is conveniently close to malls, the highway",
+   "features": [],
+   "agent_name": "",
+   "agent_phone": "",
+   "url": "https://caribbeanrealestatemls.com/properties/plot-of-land-in-hope-estate-tobago-7106fc55",
+   "site": "caribbeanrealestatemls.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "5 Acres of Prime Tobago Land For Sale Near to Cove Reef",
+   "price": 9608624,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "",
+   "location": "",
+   "pool": false,
+   "description": "Prime Tourism Development Opportunity – Tobago\n\nLocation: The Cove, Lowlands, Tobago\n\nSize: 5 Acres (218,184 sq. ft.) – Freehold Land\n\nPrope",
+   "features": [],
+   "agent_name": "",
+   "agent_phone": "",
+   "url": "https://caribbeanrealestatemls.com/properties/5-acres-of-prime-tobago-land-for-sale-near-to-cove-reef-f407649c",
+   "site": "caribbeanrealestatemls.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Prime Tobago Land Overlooking Mt. Irvine Golf Course",
+   "price": 2528587,
+   "beds": 0,
+   "baths": 0,
+   "type": "land",
+   "size": "",
+   "location": "",
+   "pool": false,
+   "description": "GREAT TOURISM OPPORTUNITY!! This breath-taking acreage is located on the southern side of the Island of Tobago. 25,000 square feet of paradi",
+   "features": [],
+   "agent_name": "",
+   "agent_phone": "",
+   "url": "https://caribbeanrealestatemls.com/properties/prime-tobago-land-overlooking-mt-irvine-golf-course-bd84239e",
+   "site": "caribbeanrealestatemls.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "New 3 Bedroom Penthouse Apartments for Sale, Plymouth Peninsula, Plymouth, Tobago",
+   "price": 7446000,
+   "beds": 0,
+   "baths": 0,
+   "type": "house",
+   "size": "",
+   "location": "",
+   "pool": false,
+   "description": "New 3 bedroom penthouse apartments for sale at Plymouth Peninsula in Tobago with resort-style amenities and stunning sea views.\n\n## New Apar",
+   "features": [],
+   "agent_name": "",
+   "agent_phone": "",
+   "url": "https://caribbeanrealestatemls.com/properties/new-3-bedroom-penthouse-apartments-for-sale-plymouth-peninsula-plymouth-tobago-f604983e",
+   "site": "caribbeanrealestatemls.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Resort Development Opportunity for Sale, Castara, Tobago",
+   "price": 122400000,
+   "beds": 0,
+   "baths": 0,
+   "type": "house",
+   "size": "",
+   "location": "",
+   "pool": false,
+   "description": "## Resort Development Opportunity\n\nThis 49.23 acre parcel of land for sale in Tobago is situated in the north west of the island, in the vil",
+   "features": [],
+   "agent_name": "",
+   "agent_phone": "",
+   "url": "https://caribbeanrealestatemls.com/properties/resort-development-opportunity-for-sale-castara-tobago-08ac1aa6",
+   "site": "caribbeanrealestatemls.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
+  },
+  {
+   "title": "Prime Development Estate for Sale in Tobago",
+   "price": 122400000,
+   "beds": 0,
+   "baths": 0,
+   "type": "house",
+   "size": "",
+   "location": "",
+   "pool": false,
+   "description": "Prime development estate located in Arnos Vale, Tobago. This is a significant land offering in a sought-after area.",
+   "features": [],
+   "agent_name": "",
+   "agent_phone": "",
+   "url": "https://caribbeanrealestatemls.com/properties/prime-development-estate-for-sale-in-tobago-dc543ff7",
+   "site": "caribbeanrealestatemls.com",
+   "firstSeen": 1796080265646,
+   "lastSeen": 1796080265646,
+   "status": "active",
+   "missed": 0
   }
  ]
 }
