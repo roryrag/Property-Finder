@@ -1,11 +1,11 @@
 {
  "meta": {
-  "lastRefresh": "2026-12-15T07:24:55.672Z",
-  "totalComps": 35,
+  "lastRefresh": "2026-12-21T19:42:02.735Z",
+  "totalComps": 36,
   "agentCount": 0,
-  "candidateCount": 35,
-  "newCandidatesThisRun": 0,
-  "relistedRemovedThisRun": 0,
+  "candidateCount": 36,
+  "newCandidatesThisRun": 2,
+  "relistedRemovedThisRun": 1,
   "stillLiveRemovedThisRun": 0
  },
  "listings": [
@@ -447,22 +447,6 @@
    "checkedAt": 1795793540372
   },
   {
-   "id": "cand_https_realestatetobago_com_property_samaan_grove",
-   "loc": "Canaan, Buccoo, Tobago",
-   "size": 9156,
-   "price": 3850000,
-   "psf": 420,
-   "tenure": "freehold",
-   "date": "2026-10-12",
-   "notes": "Samaan Grove — delisted from realestatetobago.com, possibly sold",
-   "source": "candidate",
-   "status": "candidate",
-   "title": "Samaan Grove",
-   "site": "realestatetobago.com",
-   "url": "https://realestatetobago.com/property/samaan-grove/",
-   "checkedAt": 1795793540372
-  },
-  {
    "id": "cand_https_realestatetobago_com_property_mason_hall",
    "loc": "Mason Hall, Tobago",
    "size": 5707,
@@ -554,6 +538,38 @@
    "site": "caribbeanrealestatemls.com",
    "url": "https://caribbeanrealestatemls.com/destinations/trinidad-tobago/tobago/",
    "checkedAt": 1796686789589
+  },
+  {
+   "id": "cand_https_islreal_com_directory_sale_plantations",
+   "loc": "Plantations",
+   "size": 0,
+   "price": 2250000,
+   "psf": 0,
+   "tenure": "freehold",
+   "date": "2026-12-07",
+   "notes": "Plantations — delisted from islreal.com, possibly sold",
+   "source": "candidate",
+   "status": "candidate",
+   "title": "Plantations",
+   "site": "islreal.com",
+   "url": "https://islreal.com/directory/sale/plantations/",
+   "checkedAt": 1797882122735
+  },
+  {
+   "id": "cand_https_islreal_com_directory_land_bacolet_blue_haven_development",
+   "loc": "Bacolet",
+   "size": 57053,
+   "price": 3500000,
+   "psf": 61,
+   "tenure": "freehold",
+   "date": "2026-12-07",
+   "notes": "Bacolet, Blue Haven Development — delisted from islreal.com, possibly sold",
+   "source": "candidate",
+   "status": "candidate",
+   "title": "Bacolet, Blue Haven Development",
+   "site": "islreal.com",
+   "url": "https://islreal.com/directory/land/bacolet-blue-haven-development/",
+   "checkedAt": 1797882122735
   }
  ]
 }
